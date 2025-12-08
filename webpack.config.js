@@ -46,7 +46,7 @@ export default {
     },
     plugins: [
         new HtmlWebpackPlugin({
-            title: 'Hello - Leat Sophat' ,
+            title: 'StackDev Cloud' ,
             style: `${dist}/index.css`,
             filename: 'index.html',
             template: `${src}/index.html`
