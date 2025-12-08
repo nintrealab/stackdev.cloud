@@ -7,9 +7,9 @@ import { loadFull } from "tsparticles";
         options: {
             background: {
                 color: "#000",
-                image: "url(./assets/logo.png)",
+                image: "url(./assets/logo-light.png)",
                 repeat: "no-repeat",
-                size: "20%",
+                size: "30%",
                 position: "50% 50%"
             },
             interactivity: {
